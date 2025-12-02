@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "4741-langchain"
+version = "0.1.0"
+description = "Curso de LangChain com Python via LLM OpenAI"
+authors = ["Erick Bryan Cubas <thecubas@outlook.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+openai = "^2.8.1"
+langchain = "^1.1.0"
+langchain-openai = "^1.1.0"
+langgraph = "^1.0.4"
+python-dotenv = "^1.2.1"
+langchain-community = "^0.4.1"
+pypdf = "^6.4.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
